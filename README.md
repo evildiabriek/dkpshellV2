@@ -1,5 +1,10 @@
 # dkpshell
 
+2026.12.01: 
+- system.cpp: 80% moi, 20% vibecodé > Satisfesant
+- dkpnet.cpp: 0% moi, 100% vibecodé > Médiocre
+- main.cpp:   50% moi, 50% vibecodé > Décevant
+
 **dkpshell** est un shell interactif conçu pour moderniser l’expérience des shells classiques comme Bash ou sh.
 Il est destiné aux systèmes **Linux** et n’est pas compatible avec **Windows**.
 
