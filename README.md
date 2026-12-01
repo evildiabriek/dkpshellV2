@@ -1,7 +1,7 @@
 # dkpshell
 
 2026.12.01: 
-- system.cpp: 80% moi, 20% vibecodé > Satisfesant
+- system.cpp: 80% moi, 20% vibecodé > Satisfaisant
 - dkpnet.cpp: 0% moi, 100% vibecodé > Médiocre
 - main.cpp:   50% moi, 50% vibecodé > Décevant
 
